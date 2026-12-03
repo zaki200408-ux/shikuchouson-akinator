@@ -1,0 +1,1 @@
+# shikuchouson-akinator
